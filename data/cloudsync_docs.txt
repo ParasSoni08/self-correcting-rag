@@ -1,0 +1,19 @@
+CloudSync Pro - Product Documentation
+
+CloudSync Pro is a file synchronization tool for teams. It offers three subscription tiers: Starter, Business, and Enterprise.
+
+The Starter tier costs $9 per user per month and includes 50GB of storage, basic file versioning with 7-day history, and email support with a 48-hour response time.
+
+The Business tier costs $19 per user per month and includes 500GB of storage, advanced file versioning with 30-day history, priority email support with a 12-hour response time, and team folder permissions.
+
+The Enterprise tier is custom-priced and includes unlimited storage, 365-day version history, dedicated account management, single sign-on (SSO) integration, and a 99.9% uptime SLA.
+
+CloudSync Pro supports two-factor authentication on all tiers. Data is encrypted at rest using AES-256 and in transit using TLS 1.3.
+
+The mobile apps are available for iOS and Android, supporting offline file access and automatic background sync when a connection is restored.
+
+Administrators on the Business and Enterprise tiers can configure audit logs, which track every file access, edit, and deletion event for compliance purposes. Audit logs can be exported as CSV files and are retained for 90 days by default, configurable up to 1 year on Enterprise.
+
+CloudSync Pro integrates with Slack, Microsoft Teams, and Google Workspace for notifications when files are shared or modified.
+
+Customer support is available via email on all tiers, live chat on Business and Enterprise, and phone support exclusively on Enterprise.
