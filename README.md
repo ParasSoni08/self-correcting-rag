@@ -95,6 +95,8 @@ The sample docs cover a fictional product called CloudSync Pro. Try:
 - `"How much does the Business tier cost?"` — in-scope, both should succeed
 - `"Does CloudSync Pro work with Kubernetes deployments?"` — **not** in the docs at all; best example of naive RAG hallucinating vs. agentic RAG catching it
 - `"What happens if I cancel my account, do I get my files back?"` — also out of scope, good second example
+<img width="1811" height="776" alt="image" src="https://github.com/user-attachments/assets/3ca8b88c-3a05-44b1-9f5e-2f9e5c56e4f0" />
+<img width="1801" height="633" alt="image" src="https://github.com/user-attachments/assets/eca10536-f931-47b2-8618-c1fa7690af2f" />
 
 ## Notes
 
